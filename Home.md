@@ -20,7 +20,7 @@ Estas son algunas de las funcionalidades que se están considerando e implementa
 
 ---
 
-## 🛣️ Roadmap de Desarrollo del Proyecto
+## 🛣️ Desarrollo del Proyecto
 
 El proyecto FitMatch se desarrollará a lo largo de tres unidades académicas, con una duración total de aproximadamente 3 meses. A continuación se detalla el cronograma estimado de versiones:
 
