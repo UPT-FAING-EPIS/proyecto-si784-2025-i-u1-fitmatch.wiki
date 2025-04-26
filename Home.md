@@ -26,7 +26,7 @@ El proyecto FitMatch se desarrollará a lo largo de tres unidades académicas, c
 
 | Versión | Fecha de Entrega | Objetivos principales |
 |--------|------------------|------------------------|
-| **v0.1 - Unidad 1** | 26 de abril de 2025 | Presentación de la documentación base: visión del sistema, alcance, interesados, funcionalidades principales, posicionamiento del producto y primeros wireframes. |
+| **v0.1 - Unidad 1** | 26 de abril de 2025 | Presentación de la documentación base del sistema: visión, alcance, interesados y funcionalidades principales. Se incluirán los informes FD01 al FD04 en PDF y MD: análisis económico con Terraform, puntos del Wiki y roadmap, issues. |
 | **v0.5 - Unidad 2** | 7 de junio de 2025 | Implementación parcial: interfaz de usuario inicial, registro e inicio de sesión, creación de perfiles, visualización de usuarios, geolocalización básica. |
 | **v1.0 - Unidad 3 (entrega final)** | 5 de julio de 2025 | Versión estable del sistema: integración de emparejamiento inteligente, mensajería, marketplace básico, mejoras en diseño, pruebas y presentación final del producto. |
 
